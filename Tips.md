@@ -4,7 +4,10 @@
 ```
 target_array        = [1,2,3]
 delete_target_array = [1,2]
-        target_array = target_server_ids.filter (v, i) ->
-          return !delete_target_array.includes(v)
+
+target_array = target_server_ids.filter (v, i) ->
+  return !delete_target_array.includes(v)
+
 target_array # [1] になる
+
 ```
