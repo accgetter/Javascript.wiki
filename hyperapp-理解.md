@@ -2,8 +2,11 @@
 hyperapp export two functions.
 
 1. "h" funcition.
+node の情報をhashで返却する関数
 
 2. "app" function.
+action と state を結びつける関数（action内でstateを変更する処理）
+action のfunction実行時のrenderの処理も定義
 
 // elementの情報をhashで返却するfunction
 /*
